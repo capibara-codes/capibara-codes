@@ -26,7 +26,7 @@
 
 ###
 
-<h3 align="left">👩‍💻  About Me</h3>
+<h3 align="center">👩‍💻  About Me</h3>
 
 ###
 
@@ -34,7 +34,7 @@
 
 ###
 
-<h3 align="left">🛠 Language and tools</h3>
+<h3 align="center">🛠 Language and tools</h3>
 
 ###
 
@@ -84,7 +84,7 @@
 
 ###
 
-<h3 align="left">🔥   My Stats :</h3>
+<h3 align="center">🔥   My Stats :</h3>
 
 ###
 
@@ -98,7 +98,7 @@
   <img height="200" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2F5OGIwbmVra2VvYjVrMTJpZjR6ZjZwdWpxdnpxeWJwczRveXU2biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3dqFh5ETiNaPWVrAF1/giphy.gif"  />
 </div>
 
-##### Hi there 👋
+
 
 <!--
 **capibara-codes/capibara-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
