@@ -30,7 +30,7 @@
 
 ###
 
-<p align="left">I'm Priyanka from Pune, India<br><br>- 🔭 I am doing Master’s in Data Science, transforming caffeine and raw data into scalable ETL pipelines<br>- 📚 I'm currently learning how to build Scalable ETL Pipelines and deep dive into cloud architecture.<br>- ⚡ In my free time I play Valorant, explore productivity tools, or work on web projects for small businesses.</p>
+<p align="center">I'm Priyanka from Pune, India<br><br>- 🔭 I am doing Master’s in Data Science, transforming caffeine and raw data into scalable ETL pipelines<br>- 📚 I'm currently learning how to build Scalable ETL Pipelines and deep dive into cloud architecture.<br>- ⚡ In my free time I play Valorant, explore productivity tools, or work on web projects for small businesses.</p>
 
 ###
 
