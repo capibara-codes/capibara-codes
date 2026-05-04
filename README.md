@@ -1,10 +1,10 @@
-<div align="center">
+<div align="left">
   <img height="150" src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aTZ5Ymhrcmo2aWd5eTJvc2djejlxcTl4NDlhdmhvMWc1a3JqdWhrYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zsk2C9EkoeujNpStjE/giphy.gif"  />
 </div>
 
 ###
 
-<div align="center">
+<div align="left">
   <a href="www.linkedin.com/in/priyanka-mali-b48552217" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
@@ -16,29 +16,29 @@
 
 ###
 
-<div align="center">
+<div align="left">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=capibara-codes.capibara-codes&"  />
 </div>
 
 ###
 
-<h1 align="center">Hello, I'm Priyanka!👋</h1>
+<h1 align="left">Hello, I'm Priyanka!👋</h1>
 
 ###
 
-<h3 align="center">👩‍💻  About Me</h3>
+<h3 align="left">👩‍💻  About Me</h3>
 
 ###
 
-<p align="center">I'm Priyanka from Pune, India<br><br>- 🔭 I am doing Master’s in Data Science, transforming caffeine and raw data into scalable ETL pipelines<br>- 📚 I'm currently learning how to build Scalable ETL Pipelines and deep dive into cloud architecture.<br>- ⚡ In my free time I play Valorant, explore productivity tools, or work on web projects for small businesses.</p>
+<p align="left">I'm Priyanka from Pune, India<br><br>- 🔭 I am doing Master’s in Data Science, transforming caffeine and raw data into scalable ETL pipelines<br>- 📚 I'm currently learning how to build Scalable ETL Pipelines and deep dive into cloud architecture.<br>- ⚡ In my free time I play Valorant, explore productivity tools, or work on web projects for small businesses.</p>
 
 ###
 
-<h3 align="center">🛠 Language and tools</h3>
+<h3 align="left">🛠 Language and tools</h3>
 
 ###
 
-<div align="center">
+<div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
@@ -84,17 +84,17 @@
 
 ###
 
-<h3 align="center">🔥   My Stats :</h3>
+<h3 align="left">🔥   My Stats :</h3>
 
 ###
 
-<div align="center">
+<div align="left">
   <img src="https://streak-stats.demolab.com?user=capibara-codes&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
 </div>
 
 ###
 
-<div align="center">
+<div align="left">
   <img height="200" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2F5OGIwbmVra2VvYjVrMTJpZjR6ZjZwdWpxdnpxeWJwczRveXU2biZlcD12MV9naWZzX3NlYXJjaCZjdD1n/3dqFh5ETiNaPWVrAF1/giphy.gif"  />
 </div>
 
